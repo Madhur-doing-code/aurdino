@@ -1,3 +1,4 @@
+// lrd digital pin 
 #define ldrPin 18
 
 void setup() {
